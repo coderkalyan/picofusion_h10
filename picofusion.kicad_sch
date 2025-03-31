@@ -1497,7 +1497,7 @@
     (stroke (width 0) (type default))
     (uuid 672ecf8c-4869-429e-bd95-edbc16152aaa)
   )
-  (wire (pts (xy 111.76 92.71) (xy 129.54 92.71))
+  (wire (pts (xy 111.76 92.71) (xy 132.08 92.71))
     (stroke (width 0) (type default))
     (uuid 6888b58e-03e1-43c2-8f2d-072058fa873e)
   )
@@ -3915,6 +3915,31 @@
       (project "picofusion"
         (path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
           (reference "#PWR019") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "Connector:TestPoint") (at 132.08 92.71 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
+    (uuid af3ba433-a046-43ad-8b61-77988a603ddf)
+    (property "Reference" "TP2" (at 137.16 91.44 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "FSYNC" (at 137.16 93.98 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm" (at 132.08 97.79 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" (at 132.08 97.79 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid d0a760b5-8bf2-4ded-bedc-2ff8ff855387))
+    (instances
+      (project "picofusion"
+        (path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
+          (reference "TP2") (unit 1)
         )
       )
     )
