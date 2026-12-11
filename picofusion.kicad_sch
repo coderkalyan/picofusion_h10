@@ -3935,6 +3935,16 @@
 		)
 		(uuid "763af84b-f872-475d-a36c-0a273ce8d497")
 	)
+	(text "Impedance matching"
+		(exclude_from_sim no)
+		(at 143.51 58.674 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "860a0463-41a1-465c-a4c5-e0fc44c920aa")
+	)
 	(text "TODO: what is vbus en vs. det?"
 		(exclude_from_sim no)
 		(at 157.988 83.058 0)
@@ -3944,6 +3954,16 @@
 			)
 		)
 		(uuid "ad517358-eef0-4063-8cf6-7cf9450ae693")
+	)
+	(text "TODO: possible bug in this circuit\ntest keyboard before testing manufacturing"
+		(exclude_from_sim no)
+		(at 163.068 266.954 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b1658e09-b4e4-44d0-853e-e251eb09754a")
 	)
 	(text "Reset & Boot Circuitry"
 		(exclude_from_sim no)
@@ -10910,7 +10930,7 @@
 		(dnp no)
 		(uuid "2b6f5c8a-05cf-4448-8322-d77121105d11")
 		(property "Reference" "U1"
-			(at 52.07 245.11 0)
+			(at 54.102 246.634 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10919,7 +10939,7 @@
 			)
 		)
 		(property "Value" "W25Q16"
-			(at 52.07 247.65 0)
+			(at 54.102 249.174 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10927,7 +10947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
+		(property "Footprint" "USON:8-USON"
 			(at 43.18 254 0)
 			(effects
 				(font
