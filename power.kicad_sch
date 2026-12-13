@@ -1801,12 +1801,6 @@
 		(uuid "1a1eb8af-9f74-4af5-94af-f5c8f8d85995")
 	)
 	(junction
-		(at 45.72 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ed05ccf-307a-479e-b4f9-1b3e2d05d02a")
-	)
-	(junction
 		(at 82.55 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1825,6 +1819,12 @@
 		(uuid "709a703f-2b10-4808-825e-9ee3a6dc7474")
 	)
 	(junction
+		(at 29.21 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b3d73cc-d4a7-4c98-a9c4-acff379f32e5")
+	)
+	(junction
 		(at 165.1 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1835,6 +1835,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "baa618bf-41e5-4028-8fe7-a9e443c7b42c")
+	)
+	(junction
+		(at 152.4 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4b86d5c-dd4f-427d-ae19-0320a931bd8a")
+	)
+	(junction
+		(at 43.18 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f23bf7a0-0f15-4755-b5b6-6e24b8741ba6")
 	)
 	(junction
 		(at 152.4 52.07)
@@ -1874,7 +1886,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 33.02) (xy 152.4 35.56)
+			(xy 152.4 33.02) (xy 152.4 34.29)
 		)
 		(stroke
 			(width 0)
@@ -1944,6 +1956,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 40.64) (xy 48.26 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3173012a-a302-416a-be0d-a2e91c0333f5")
+	)
+	(wire
+		(pts
 			(xy 204.47 30.48) (xy 204.47 33.02)
 		)
 		(stroke
@@ -1951,16 +1973,6 @@
 			(type default)
 		)
 		(uuid "36e5a112-4ba7-4282-a91a-e501b5ab09a5")
-	)
-	(wire
-		(pts
-			(xy 157.48 33.02) (xy 154.94 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3895d785-69ce-4363-99bd-3ae35064f10e")
 	)
 	(wire
 		(pts
@@ -2114,16 +2126,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 43.18) (xy 45.72 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5dd17b30-dfac-41ed-b55e-340950a36dac")
-	)
-	(wire
-		(pts
 			(xy 214.63 43.18) (xy 214.63 45.72)
 		)
 		(stroke
@@ -2164,6 +2166,26 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 40.64) (xy 29.21 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bf26fb0-dd4b-469f-b9a6-83d0eff9f47c")
+	)
+	(wire
+		(pts
+			(xy 154.94 34.29) (xy 154.94 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d546727-2b86-49bd-ba18-6b8f7940fdfe")
+	)
+	(wire
+		(pts
 			(xy 25.4 50.8) (xy 25.4 53.34)
 		)
 		(stroke
@@ -2171,6 +2193,36 @@
 			(type default)
 		)
 		(uuid "7fc96115-37f0-4eb9-b985-292becf8dc08")
+	)
+	(wire
+		(pts
+			(xy 43.18 43.18) (xy 43.18 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "842a3451-0f30-4f00-b0b3-422e6e0d0ef4")
+	)
+	(wire
+		(pts
+			(xy 152.4 34.29) (xy 152.4 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8498b65f-a4a9-43a0-a1a6-f30657670aed")
+	)
+	(wire
+		(pts
+			(xy 31.75 40.64) (xy 29.21 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84ca1124-f1c7-4a50-82f1-6b52be946318")
 	)
 	(wire
 		(pts
@@ -2204,23 +2256,13 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 40.64) (xy 48.26 40.64)
+			(xy 40.64 43.18) (xy 43.18 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d147424-e29a-4b31-8589-e5ca64303216")
-	)
-	(wire
-		(pts
-			(xy 154.94 33.02) (xy 154.94 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a387a9ff-1b08-4083-85b5-58341a337eb6")
+		(uuid "9eeae0b7-5aa6-430e-b983-3908b80fb450")
 	)
 	(wire
 		(pts
@@ -2261,6 +2303,16 @@
 			(type default)
 		)
 		(uuid "be30e908-a7e5-42b7-8cf7-9e4038b1b85d")
+	)
+	(wire
+		(pts
+			(xy 152.4 34.29) (xy 154.94 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6d0584-33a5-43f3-aa81-9c92dea1fd68")
 	)
 	(polyline
 		(pts
@@ -2304,7 +2356,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 38.1) (xy 45.72 40.64)
+			(xy 45.72 38.1) (xy 45.72 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2422,17 +2474,6 @@
 		)
 		(uuid "cb60064e-4343-4786-a2e8-df9745b4a868")
 	)
-	(hierarchical_label "ISENSE_EN"
-		(shape input)
-		(at 157.48 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4e8c3b2f-e57d-4df7-92ff-a75286531ddf")
-	)
 	(hierarchical_label "VSENSE_5V"
 		(shape input)
 		(at 201.93 43.18 180)
@@ -2454,6 +2495,17 @@
 			(justify left)
 		)
 		(uuid "cd82b4e8-3627-4420-9c97-bc084f86ab7a")
+	)
+	(hierarchical_label "ENABLE"
+		(shape input)
+		(at 40.64 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f32e8fe2-b8d9-473b-9c81-0c4be5cfc5c3")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -2580,7 +2632,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Nordic_AQFN-94-1EP_7x7mm_P0.4mm"
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4984,6 +5036,86 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/896cbf26-67bc-46a4-aa09-b81710008ef2"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 35.56 40.64 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5afca62-dfee-428c-963d-eb0d06baf063")
+		(property "Reference" "R15"
+			(at 35.56 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 35.56 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+			(at 35.56 38.862 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 35.56 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "401b7732-d4b6-423e-a40b-7e079e744a1b")
+		)
+		(pin "1"
+			(uuid "9e242acf-7424-4bc8-a9c5-efb9d6b3d7cf")
+		)
+		(instances
+			(project "picofusion"
+				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/896cbf26-67bc-46a4-aa09-b81710008ef2"
+					(reference "R15")
 					(unit 1)
 				)
 			)

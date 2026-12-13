@@ -1705,16 +1705,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 64.77) (xy 55.88 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "483cb9ce-e002-49ff-9742-2a2af6b4ec8f")
-	)
-	(wire
-		(pts
 			(xy 92.71 44.45) (xy 92.71 41.91)
 		)
 		(stroke
@@ -1782,26 +1772,6 @@
 			(type default)
 		)
 		(uuid "5eb399e6-c147-4ef5-a080-16ca998a8f20")
-	)
-	(wire
-		(pts
-			(xy 35.56 64.77) (xy 38.1 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6244c261-cd43-44c8-a066-0b552db04e7b")
-	)
-	(wire
-		(pts
-			(xy 58.42 67.31) (xy 58.42 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69d269eb-2873-47a8-847c-fee2c250ac43")
 	)
 	(wire
 		(pts
@@ -2005,16 +1975,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 64.77) (xy 48.26 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c91bc1df-8e40-403f-a664-7099efbed792")
-	)
-	(wire
-		(pts
 			(xy 231.14 60.96) (xy 233.68 60.96)
 		)
 		(stroke
@@ -2128,17 +2088,6 @@
 		)
 		(uuid "5512e9a1-f0ad-4077-8f13-a421641bb953")
 	)
-	(hierarchical_label "LED_PWR"
-		(shape input)
-		(at 35.56 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6113b519-842e-4dd1-853b-d86c0a1c684d")
-	)
 	(hierarchical_label "CAN_P"
 		(shape input)
 		(at 151.13 66.04 0)
@@ -2237,107 +2186,6 @@
 			(justify right)
 		)
 		(uuid "fb586de6-5979-41d7-b394-b80f012efdd2")
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 41.91 64.77 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0378a987-35fb-4bd2-b788-9d15e330f610")
-		(property "Reference" "D6"
-			(at 41.91 58.674 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BLUE"
-			(at 41.91 61.214 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 41.91 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 41.91 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 41.91 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "APHHS1005LQBC/D-V"
-			(at 41.91 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9bb502d2-e1ac-4388-9bf7-4d76b13b9eb4")
-		)
-		(pin "1"
-			(uuid "eb8840d2-4ce7-4f05-a071-e505f246685b")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/e5aa3533-5669-40a0-bf77-551a163f0f44"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -3305,85 +3153,6 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/e5aa3533-5669-40a0-bf77-551a163f0f44"
 					(reference "#PWR052")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 52.07 64.77 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6216f1ef-2759-447d-af61-2c86c344ac0a")
-		(property "Reference" "R23"
-			(at 52.07 62.484 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1K5"
-			(at 52.07 64.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 52.07 66.548 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 52.07 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8fe9c4b6-4470-46ba-9c41-b40fdb699944")
-		)
-		(pin "1"
-			(uuid "b61f0123-0d09-452b-9a84-79639d26dc2f")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/e5aa3533-5669-40a0-bf77-551a163f0f44"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -5067,84 +4836,6 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/e5aa3533-5669-40a0-bf77-551a163f0f44"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 58.42 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ffea822a-1a32-49bf-9e0c-2899b6beb9fe")
-		(property "Reference" "#PWR024"
-			(at 58.42 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "21b91bbf-a027-4fb6-b3fb-c93d0d69288a")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/e5aa3533-5669-40a0-bf77-551a163f0f44"
-					(reference "#PWR024")
 					(unit 1)
 				)
 			)

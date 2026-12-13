@@ -5135,6 +5135,10 @@
 		(uuid "794cbe8e-23c4-402d-aa6c-28aba02e0c59")
 	)
 	(no_connect
+		(at 120.65 81.28)
+		(uuid "80064c9e-734d-4f1c-a786-59fcc71edc18")
+	)
+	(no_connect
 		(at 120.65 187.96)
 		(uuid "8301a7b8-59ba-4514-9791-1e0dc8309021")
 	)
@@ -5776,7 +5780,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 113.03) (xy 224.79 113.03)
+			(xy 204.47 114.3) (xy 224.79 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5906,16 +5910,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 81.28) (xy 142.24 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "386a4356-cc0b-416f-b1f1-bca5675a6e33")
-	)
-	(wire
-		(pts
 			(xy 50.8 67.31) (xy 50.8 57.15)
 		)
 		(stroke
@@ -6023,16 +6017,6 @@
 			(type default)
 		)
 		(uuid "3df81f56-83e9-45b0-a199-5654ebafbc40")
-	)
-	(wire
-		(pts
-			(xy 120.65 185.42) (xy 142.24 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e506572-fc16-435e-ad6e-a36e1df5e055")
 	)
 	(wire
 		(pts
@@ -7226,7 +7210,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 106.68) (xy 224.79 106.68)
+			(xy 204.47 107.95) (xy 224.79 107.95)
 		)
 		(stroke
 			(width 0)
@@ -7403,16 +7387,6 @@
 			(type default)
 		)
 		(uuid "b1df0849-9f24-4f03-b96b-6805e5fb1746")
-	)
-	(wire
-		(pts
-			(xy 204.47 91.44) (xy 224.79 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1fc74e2-0f46-42fb-a406-b714e4131c02")
 	)
 	(wire
 		(pts
@@ -7596,7 +7570,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 110.49) (xy 224.79 110.49)
+			(xy 204.47 111.76) (xy 224.79 111.76)
 		)
 		(stroke
 			(width 0)
@@ -7743,6 +7717,16 @@
 			(type default)
 		)
 		(uuid "ccc5ab0d-553a-4a96-bcac-6a9c5c3d9d72")
+	)
+	(wire
+		(pts
+			(xy 204.47 105.41) (xy 224.79 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccc94b1d-f352-4238-86dd-f60c1b05e1ec")
 	)
 	(wire
 		(pts
@@ -8544,16 +8528,6 @@
 		)
 		(uuid "103a9c87-c0ed-48b8-bff6-e2f853c1da74")
 	)
-	(label "ISENSE_EN"
-		(at 142.24 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "12246cd0-da8a-4c80-8b29-2ecde337161a")
-	)
 	(label "ENABLE"
 		(at 262.89 38.1 0)
 		(effects
@@ -8715,7 +8689,7 @@
 		(uuid "36ddf378-438f-4b55-850b-f1a14f880129")
 	)
 	(label "ISENSE_EN"
-		(at 204.47 106.68 0)
+		(at 204.47 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8733,6 +8707,16 @@
 			(justify right bottom)
 		)
 		(uuid "3deb4464-6d19-4844-adbc-b9628c204cb0")
+	)
+	(label "ENABLE"
+		(at 204.47 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e923884-f3cb-4627-8710-9a2ba21b25b2")
 	)
 	(label "USB_DP"
 		(at 157.48 63.5 180)
@@ -8775,7 +8759,7 @@
 		(uuid "42a49e73-55ad-4d28-8836-2f53dbc9dd69")
 	)
 	(label "VSENSE_5V"
-		(at 204.47 110.49 0)
+		(at 204.47 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8994,16 +8978,6 @@
 		)
 		(uuid "7871b659-33a9-4344-8edd-0cdda1a7b5b7")
 	)
-	(label "ENABLE"
-		(at 142.24 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7ca7376d-a6f7-4862-91b8-485f990e25cc")
-	)
 	(label "PWM3A_FSYNC"
 		(at 142.24 88.9 180)
 		(effects
@@ -9205,7 +9179,7 @@
 		(uuid "b633aad2-73bc-4be0-8ed8-28b562583b5d")
 	)
 	(label "ISENSE"
-		(at 204.47 113.03 0)
+		(at 204.47 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9233,16 +9207,6 @@
 			(justify left bottom)
 		)
 		(uuid "b97dc666-a627-402f-87b1-3fd43e9f5657")
-	)
-	(label "LED_PWR"
-		(at 204.47 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c530675f-5ae1-4a7e-8053-9bde20e67611")
 	)
 	(label "I2C1_SCL_GNSS"
 		(at 142.24 111.76 180)
@@ -17846,7 +17810,7 @@
 	)
 	(sheet
 		(at 224.79 102.87)
-		(size 22.86 13.97)
+		(size 22.86 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -17883,7 +17847,7 @@
 			)
 		)
 		(pin "ISENSE" input
-			(at 224.79 113.03 180)
+			(at 224.79 114.3 180)
 			(uuid "1225f705-6618-48b8-9391-e135c80da2b3")
 			(effects
 				(font
@@ -17893,7 +17857,7 @@
 			)
 		)
 		(pin "ISENSE_EN" input
-			(at 224.79 106.68 180)
+			(at 224.79 107.95 180)
 			(uuid "dd12ce76-d318-494d-8f5f-ccc3a941569a")
 			(effects
 				(font
@@ -17903,8 +17867,18 @@
 			)
 		)
 		(pin "VSENSE_5V" input
-			(at 224.79 110.49 180)
+			(at 224.79 111.76 180)
 			(uuid "164a272f-4713-478d-9b6e-99b1a51466cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENABLE" input
+			(at 224.79 105.41 180)
+			(uuid "4040a15e-43e2-4bfd-8d68-99e36a0d5a0f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18031,16 +18005,6 @@
 		(pin "LED_B{slash}E" input
 			(at 224.79 88.9 180)
 			(uuid "265f5c46-6c6d-4f6b-96dd-42adf0140bb8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LED_PWR" input
-			(at 224.79 91.44 180)
-			(uuid "fced74b7-4c39-48d5-a1b1-84311d1418d0")
 			(effects
 				(font
 					(size 1.27 1.27)
