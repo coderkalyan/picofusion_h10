@@ -4098,7 +4098,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN_Extra:Nexperia_DFN0606-3"
 			(at 232.41 50.8 0)
 			(effects
 				(font

@@ -4291,12 +4291,6 @@
 		(uuid "923ffcff-f4bc-4e3c-9f1d-4fe2cfaadfe8")
 	)
 	(junction
-		(at 177.8 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "95d3b928-960d-4a10-a874-106daeff9ea6")
-	)
-	(junction
 		(at 356.87 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4445,12 +4439,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2ee3285-42f9-4484-a351-a3442eea6da2")
-	)
-	(junction
-		(at 177.8 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7babd6f-210d-40eb-a930-89a2b031b049")
 	)
 	(junction
 		(at 361.95 62.23)
@@ -5526,7 +5514,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 40.64) (xy 180.34 40.64)
+			(xy 170.18 40.64) (xy 180.34 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5786,16 +5774,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 40.64) (xy 177.8 40.64)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "5d4c22de-4408-4fec-88ac-25764116f4c3")
-	)
-	(wire
-		(pts
 			(xy 285.75 106.68) (xy 290.83 106.68)
 		)
 		(stroke
@@ -5933,16 +5911,6 @@
 			(type default)
 		)
 		(uuid "644f2a62-dcbb-4e7a-be86-ecf6acb177ba")
-	)
-	(wire
-		(pts
-			(xy 177.8 27.94) (xy 177.8 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6460aff2-64fd-419a-bb9e-d218acbdae8e")
 	)
 	(wire
 		(pts
@@ -6336,7 +6304,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 27.94) (xy 180.34 27.94)
+			(xy 170.18 27.94) (xy 180.34 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6653,16 +6621,6 @@
 			(type default)
 		)
 		(uuid "9673856e-b313-4879-a4d5-af52dddc6c7f")
-	)
-	(wire
-		(pts
-			(xy 177.8 38.1) (xy 177.8 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97487187-7496-4482-874b-68efdbca7e81")
 	)
 	(wire
 		(pts
@@ -7723,16 +7681,6 @@
 			(type default)
 		)
 		(uuid "eb480758-05ae-40fd-aeed-93d9e62a9ffe")
-	)
-	(wire
-		(pts
-			(xy 170.18 27.94) (xy 177.8 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec989fdb-cca1-4d41-936c-cd2cdfe43c1e")
 	)
 	(wire
 		(pts
@@ -9728,7 +9676,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "picofusion_stamp:PinCastellation_1x10_P2.00mm_Vertical"
+		(property "Footprint" "picofusion_stamp:PinCastellation_1x08_P2.00mm_Vertical"
 			(at 387.35 43.18 0)
 			(effects
 				(font
@@ -10483,84 +10431,6 @@
 			(project ""
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 177.8 34.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "25539522-5a95-4675-af80-f5bfe0bfb6d8")
-		(property "Reference" "C29"
-			(at 177.8 31.7499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 177.8 36.8299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 178.7652 38.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 177.8 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 177.8 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 177.8 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "67746c2a-a972-4d7c-b782-67124cb5dfd4")
-		)
-		(pin "2"
-			(uuid "28552523-6acc-4bfd-a00f-b08516d97e77")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
-					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -11930,7 +11800,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "picofusion_stamp:PinCastellation_1x10_P2.00mm_Vertical"
+		(property "Footprint" "picofusion_stamp:PinCastellation_1x08_P2.00mm_Vertical"
 			(at 387.35 90.17 0)
 			(effects
 				(font
@@ -13228,7 +13098,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "picofusion_stamp:PinCastellation_1x10_P2.00mm_Vertical"
+		(property "Footprint" "picofusion_stamp:PinCastellation_1x08_P2.00mm_Vertical"
 			(at 312.42 90.17 0)
 			(effects
 				(font
@@ -14585,7 +14455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD_Extra:AOTA-B201610S3R3-101-T"
 			(at 39.37 73.66 0)
 			(effects
 				(font
@@ -14993,7 +14863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RP2350_80QFN_minimal:RP2350-QFN-80-1EP_10x10_P0.4mm_EP3.4x3.4mm_ThermalVias"
+		(property "Footprint" "Package_DFN_QFN:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm_ThermalVias"
 			(at 64.77 106.68 0)
 			(effects
 				(font
@@ -15704,7 +15574,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "picofusion_stamp:PinCastellation_1x10_P2.00mm_Vertical"
+		(property "Footprint" "picofusion_stamp:PinCastellation_1x08_P2.00mm_Vertical"
 			(at 312.42 43.18 0)
 			(effects
 				(font

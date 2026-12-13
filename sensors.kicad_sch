@@ -541,7 +541,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "BMM350:BGA-9_3x3_1.28x1.28mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2459,7 +2459,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BMM350:BGA-9_3x3_1.28x1.28mm"
 			(at 130.81 58.42 0)
 			(effects
 				(font
