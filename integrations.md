@@ -18,3 +18,8 @@
   GPIO4 internal pull-down for extra margin; the divider works without it.
 - Read it as a plain input, or use GPIO4's USB VBUS DET function so the USB
   controller sees real VBUS instead of TinyUSB's default forced detect.
+
+## U2 RP2354B: UART RX inputs
+
+- Enable the internal pull-ups on GPIO13 (UART0 RX, GNSS) and GPIO25 (UART1 RX,
+  telemetry); they float if the carrier leaves those castellations unconnected.

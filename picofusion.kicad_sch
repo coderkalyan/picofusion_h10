@@ -6,11 +6,314 @@
 	(paper "A3")
 	(title_block
 		(title "PicoFusion H10")
-		(date "2023-10-31")
+		(date "2026-12-13")
 		(rev "3")
 		(company "Kalyan S, Vincent W, Kai G")
 	)
 	(lib_symbols
+		(symbol "Connector:TC2030"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TC2030"
+				(at 1.27 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+				(at 1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/2019/12/TC2030-IDC-NL-Datasheet-Rev-B.pdf"
+				(at 1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Tag-Connect’s 6-pins connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Debug plug-of-nails"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*TC2030*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TC2030_1_1"
+				(rectangle
+					(start -2.54 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -0.762 -5.842)
+					(radius 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.27 5.842)
+					(radius 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.302 -5.842)
+					(radius 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -4626,6 +4929,12 @@
 		(uuid "b415a119-fd6a-4e92-9501-86a8380f2b63")
 	)
 	(junction
+		(at 166.37 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8e73f0d-111c-4078-99d1-8a30c3961152")
+	)
+	(junction
 		(at 341.63 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4648,6 +4957,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfc4cd6f-3c5a-4540-873a-6ec71f9b8ab7")
+	)
+	(junction
+		(at 39.37 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3eb4b84-5c00-4050-a0dc-95c6a3c68c93")
 	)
 	(junction
 		(at 21.59 64.77)
@@ -4792,6 +5107,10 @@
 		(uuid "3c13821b-7993-4d0c-90b6-36c515f7d74c")
 	)
 	(no_connect
+		(at 229.87 153.67)
+		(uuid "6a21f460-9f05-4e36-8993-9002cf2e19eb")
+	)
+	(no_connect
 		(at 307.34 92.71)
 		(uuid "6c985ef4-f217-4816-95fc-7d901301605c")
 	)
@@ -4907,7 +5226,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 154.94) (xy 226.06 154.94)
+			(xy 232.41 151.13) (xy 229.87 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4967,7 +5286,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 154.94) (xy 215.9 154.94)
+			(xy 247.65 151.13) (xy 240.03 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5167,6 +5486,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 27.94) (xy 60.96 27.94)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "178201a6-4959-4e1b-8d77-0af0c631a25a")
+	)
+	(wire
+		(pts
 			(xy 88.9 250.19) (xy 86.36 250.19)
 		)
 		(stroke
@@ -5257,7 +5586,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 149.86) (xy 223.52 147.32)
+			(xy 214.63 148.59) (xy 214.63 146.05)
 		)
 		(stroke
 			(width 0)
@@ -5377,7 +5706,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 149.86) (xy 223.52 149.86)
+			(xy 217.17 148.59) (xy 214.63 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5677,6 +6006,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 25.4) (xy 39.37 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d1bfdc1-74a0-40f1-ba2c-9379c2ac1b81")
+	)
+	(wire
+		(pts
 			(xy 204.47 86.36) (xy 224.79 86.36)
 		)
 		(stroke
@@ -5754,6 +6093,16 @@
 			(type default)
 		)
 		(uuid "41bc29ce-d082-46b2-9de6-38600b220d01")
+	)
+	(wire
+		(pts
+			(xy 166.37 110.49) (xy 166.37 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41f1400e-2cc9-4ad7-8d20-51fcd5096707")
 	)
 	(wire
 		(pts
@@ -5987,6 +6336,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 121.92) (xy 166.37 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59fdb241-4247-4156-8e66-18febeaa429d")
+	)
+	(wire
+		(pts
 			(xy 147.32 63.5) (xy 157.48 63.5)
 		)
 		(stroke
@@ -6057,7 +6416,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 160.02) (xy 215.9 160.02)
+			(xy 205.74 172.72) (xy 215.9 172.72)
 		)
 		(stroke
 			(width 0)
@@ -6087,7 +6446,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 152.4) (xy 215.9 152.4)
+			(xy 247.65 148.59) (xy 240.03 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6254,6 +6613,16 @@
 			(type solid)
 		)
 		(uuid "6dae6b74-b8c1-473c-9afe-932691029c95")
+	)
+	(wire
+		(pts
+			(xy 176.53 110.49) (xy 176.53 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd61daa-b0c5-4d55-85f4-607cbc5d8368")
 	)
 	(wire
 		(pts
@@ -6797,7 +7166,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 152.4) (xy 226.06 152.4)
+			(xy 232.41 148.59) (xy 229.87 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6987,6 +7356,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 124.46) (xy 176.53 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af58095f-770d-4b27-80a2-ff444db51916")
+	)
+	(wire
+		(pts
 			(xy 356.87 62.23) (xy 361.95 62.23)
 		)
 		(stroke
@@ -7147,7 +7526,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 27.94) (xy 60.96 27.94)
+			(xy 36.83 27.94) (xy 39.37 27.94)
 		)
 		(stroke
 			(width 0)
@@ -7287,13 +7666,23 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 157.48) (xy 226.06 157.48)
+			(xy 214.63 151.13) (xy 217.17 151.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c4dd102e-967b-4bad-a586-415674a3e251")
+	)
+	(wire
+		(pts
+			(xy 166.37 109.22) (xy 166.37 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c54e28bb-f76e-4397-8e28-3f5fb0849c8a")
 	)
 	(wire
 		(pts
@@ -7507,7 +7896,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 157.48) (xy 215.9 157.48)
+			(xy 199.39 151.13) (xy 207.01 151.13)
 		)
 		(stroke
 			(width 0)
@@ -7697,6 +8086,26 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 124.46) (xy 176.53 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3795dd6-a2fb-4e6b-b8e9-124e2ba48f86")
+	)
+	(wire
+		(pts
+			(xy 166.37 110.49) (xy 176.53 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4f8ba80-9043-44e2-bd64-56f499048e7d")
+	)
+	(wire
+		(pts
 			(xy 147.32 38.1) (xy 147.32 40.64)
 		)
 		(stroke
@@ -7737,7 +8146,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 162.56) (xy 223.52 165.1)
+			(xy 214.63 153.67) (xy 214.63 156.21)
 		)
 		(stroke
 			(width 0)
@@ -7847,7 +8256,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 160.02) (xy 226.06 160.02)
+			(xy 223.52 172.72) (xy 226.06 172.72)
 		)
 		(stroke
 			(width 0)
@@ -7934,6 +8343,16 @@
 			(type default)
 		)
 		(uuid "f3ce3a0b-6ba3-48f7-b11c-901be6c6b1ee")
+	)
+	(wire
+		(pts
+			(xy 148.59 121.92) (xy 166.37 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f46a3090-97f5-406c-8773-72e9190b4da2")
 	)
 	(wire
 		(pts
@@ -8037,7 +8456,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 162.56) (xy 223.52 162.56)
+			(xy 217.17 153.67) (xy 214.63 153.67)
 		)
 		(stroke
 			(width 0)
@@ -8306,12 +8725,12 @@
 		(uuid "3bf3e879-3f9b-41f8-8bb6-ff278d895b2c")
 	)
 	(label "SWDIO"
-		(at 205.74 152.4 0)
+		(at 247.65 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "3deb4464-6d19-4844-adbc-b9628c204cb0")
 	)
@@ -8396,7 +8815,7 @@
 		(uuid "4fb6936a-c011-4c12-961c-f122a7057f52")
 	)
 	(label "BOOTSEL"
-		(at 205.74 160.02 0)
+		(at 205.74 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8474,6 +8893,16 @@
 			(justify left bottom)
 		)
 		(uuid "65541256-fba5-48fe-a550-de9d5cc68217")
+	)
+	(label "I2C1_SDA_GNSS"
+		(at 148.59 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "679a3fb9-f6cc-4480-b3dc-c7716bd04c9e")
 	)
 	(label "I2C0_SCL_SENSOR"
 		(at 201.93 49.53 0)
@@ -8736,7 +9165,7 @@
 		(uuid "ae4d706a-1fbf-4c5a-b607-a96fb9177ff6")
 	)
 	(label "nRST"
-		(at 205.74 157.48 0)
+		(at 199.39 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8786,12 +9215,12 @@
 		(uuid "b73def24-e135-45c7-8234-ace590bacecc")
 	)
 	(label "SWCLK"
-		(at 205.74 154.94 0)
+		(at 247.65 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b96546bb-8aef-4b9c-adbc-0d01d53c405c")
 	)
@@ -8934,6 +9363,16 @@
 			(justify right bottom)
 		)
 		(uuid "e3acc472-8e19-4dd7-aedf-466975695055")
+	)
+	(label "I2C1_SCL_GNSS"
+		(at 148.59 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4108ec3-5ac2-4f94-8570-7062bb037390")
 	)
 	(label "SPI1_SCK_ICM45686"
 		(at 142.24 99.06 180)
@@ -9223,7 +9662,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 359.41 59.6899 90)
 			(hide yes)
 			(show_name no)
@@ -9278,6 +9717,84 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
 					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 166.37 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05528a27-91d9-4fc0-a606-dbaa3d9b1fe5")
+		(property "Reference" "#PWR03"
+			(at 166.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 166.37 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30a912a7-3823-487a-b7b0-8b3db29f88e5")
+		)
+		(instances
+			(project "picofusion"
+				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9568,7 +10085,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 219.71 157.48 90)
+		(at 210.82 151.13 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9578,7 +10095,7 @@
 		(dnp no)
 		(uuid "08fc6bcd-0483-4a24-99a0-92527eb715e0")
 		(property "Reference" "R31"
-			(at 224.79 156.21 90)
+			(at 215.9 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9588,7 +10105,7 @@
 			)
 		)
 		(property "Value" "47"
-			(at 219.71 157.48 90)
+			(at 210.82 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9598,7 +10115,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 219.71 159.258 90)
+			(at 210.82 152.908 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,7 +10126,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 157.48 0)
+			(at 210.82 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9620,7 +10137,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 219.71 157.48 0)
+			(at 210.82 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10327,7 +10844,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 298.45 104.1399 90)
 			(hide yes)
 			(show_name no)
@@ -10652,7 +11169,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 165.1 0)
+		(at 214.63 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10663,7 +11180,7 @@
 		(fields_autoplaced yes)
 		(uuid "25398d7a-b227-4cc3-95b2-ed7703d3aaaa")
 		(property "Reference" "#PWR027"
-			(at 223.52 171.45 0)
+			(at 214.63 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10674,7 +11191,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 170.18 0)
+			(at 214.63 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10684,7 +11201,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 165.1 0)
+			(at 214.63 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10695,7 +11212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 165.1 0)
+			(at 214.63 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10706,7 +11223,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 165.1 0)
+			(at 214.63 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10750,7 +11267,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 284.48 57.1499 90)
 			(hide yes)
 			(show_name no)
@@ -10993,7 +11510,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 226.06 149.86 270)
+		(at 39.37 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11001,9 +11518,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2a58ee5a-3461-415e-8c57-07323f1a88a3")
-		(property "Reference" "TP4"
-			(at 231.14 149.8599 90)
+		(fields_autoplaced yes)
+		(uuid "2bfbae8e-3f27-415a-a4e4-5101c4fe58a2")
+		(property "Reference" "TP1"
+			(at 41.91 20.8279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11013,8 +11531,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3V3"
-			(at 234.95 149.86 90)
+		(property "Value" "1V1"
+			(at 41.91 23.3679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11025,7 +11543,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 226.06 154.94 0)
+			(at 44.45 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11036,7 +11554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 154.94 0)
+			(at 44.45 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11047,7 +11565,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 226.06 149.86 0)
+			(at 39.37 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11058,12 +11576,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e55888b8-9ba4-41a3-8345-f07dd6e13c61")
+			(uuid "84f0fa02-ead8-44fd-b6c1-861adb1bcb88")
 		)
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
-					(reference "TP4")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -12047,84 +12565,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 226.06 154.94 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "50d6519b-94d5-4762-af4a-05b130e806c3")
-		(property "Reference" "TP6"
-			(at 231.14 154.9399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SWCLK"
-			(at 234.95 154.94 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 226.06 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 226.06 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac0e56e9-42a4-40a7-9670-e71d7f5e162d")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 21.59 76.2 0)
 		(unit 1)
@@ -12639,7 +13079,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 356.87 104.1399 90)
 			(hide yes)
 			(show_name no)
@@ -12876,7 +13316,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 361.95 104.1399 90)
 			(hide yes)
 			(show_name no)
@@ -12958,7 +13398,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 364.49 59.6899 90)
 			(hide yes)
 			(show_name no)
@@ -13845,7 +14285,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 288.29 104.1399 90)
 			(hide yes)
 			(show_name no)
@@ -14063,7 +14503,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 219.71 160.02 90)
+		(at 219.71 172.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14073,7 +14513,7 @@
 		(dnp no)
 		(uuid "8e1fca30-9e7e-4a67-bf19-9d5e97c84a54")
 		(property "Reference" "R32"
-			(at 224.79 158.75 90)
+			(at 224.79 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14083,7 +14523,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 219.71 160.02 90)
+			(at 219.71 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14093,7 +14533,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 219.71 161.798 90)
+			(at 219.71 174.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14104,7 +14544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 160.02 0)
+			(at 219.71 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14115,7 +14555,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 219.71 160.02 0)
+			(at 219.71 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14318,7 +14758,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 369.57 59.6899 90)
 			(hide yes)
 			(show_name no)
@@ -14400,7 +14840,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 374.65 59.6899 90)
 			(hide yes)
 			(show_name no)
@@ -14462,7 +14902,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 219.71 154.94 90)
+		(at 236.22 151.13 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14472,7 +14913,7 @@
 		(dnp no)
 		(uuid "9d70b189-d56e-4b67-a6fe-9a8052c6a809")
 		(property "Reference" "R30"
-			(at 224.79 153.67 90)
+			(at 231.14 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14482,7 +14923,7 @@
 			)
 		)
 		(property "Value" "47"
-			(at 219.71 154.94 90)
+			(at 236.22 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14492,7 +14933,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 219.71 156.718 90)
+			(at 236.22 152.908 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14503,7 +14944,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 154.94 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14514,7 +14955,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 219.71 154.94 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14622,86 +15063,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 226.06 152.4 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a07863ef-f755-498e-99af-5aa93329bbc4")
-		(property "Reference" "TP5"
-			(at 231.14 152.3999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SWDIO"
-			(at 234.95 152.4 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 226.06 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 226.06 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f37fd906-5928-45ed-8e72-876a6dced44e")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
-					(reference "TP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
-		(at 223.52 147.32 0)
+		(at 214.63 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14712,7 +15075,7 @@
 		(fields_autoplaced yes)
 		(uuid "a15178ab-a0b8-4c13-99cc-931360d8b182")
 		(property "Reference" "#PWR068"
-			(at 223.52 151.13 0)
+			(at 214.63 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14723,7 +15086,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 223.52 142.24 0)
+			(at 214.63 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14733,7 +15096,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 147.32 0)
+			(at 214.63 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14744,7 +15107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 147.32 0)
+			(at 214.63 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14755,7 +15118,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 223.52 147.32 0)
+			(at 214.63 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14902,7 +15265,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 354.33 59.6899 90)
 			(hide yes)
 			(show_name no)
@@ -15222,7 +15585,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 293.37 104.1399 90)
 			(hide yes)
 			(show_name no)
@@ -15277,84 +15640,6 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
 					(reference "D19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 226.06 157.48 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "adb87fdf-0ab6-4593-9e26-6198348a3e43")
-		(property "Reference" "TP8"
-			(at 231.14 157.4799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RUN"
-			(at 234.95 157.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 226.06 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 226.06 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e62f5119-2579-4757-a724-ac63826d092a")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
-					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -16015,7 +16300,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 344.17 59.6899 90)
 			(hide yes)
 			(show_name no)
@@ -16237,7 +16522,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 219.71 152.4 90)
+		(at 166.37 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16245,29 +16530,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d13efe04-6062-4ffb-a7a2-1c4a612694db")
-		(property "Reference" "R29"
-			(at 224.79 151.13 90)
+		(fields_autoplaced yes)
+		(uuid "ccdc4932-fa92-49ee-8eb9-1a47f9d3bf4c")
+		(property "Reference" "R34"
+			(at 168.91 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "47"
-			(at 219.71 152.4 90)
+		(property "Value" "4K7"
+			(at 168.91 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 219.71 154.178 90)
+			(at 164.592 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16278,7 +16566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 152.4 0)
+			(at 166.37 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16289,7 +16577,87 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 219.71 152.4 0)
+			(at 166.37 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95999598-e4f5-458d-84f0-cfa6ae61d023")
+		)
+		(pin "2"
+			(uuid "16f16b5e-6c54-4f0b-9e50-e2c5663f00b6")
+		)
+		(instances
+			(project "picofusion"
+				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 236.22 148.59 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d13efe04-6062-4ffb-a7a2-1c4a612694db")
+		(property "Reference" "R29"
+			(at 231.14 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47"
+			(at 236.22 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 236.22 150.368 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 236.22 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16309,6 +16677,88 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
 					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 176.53 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d192cc22-3cb4-45b7-8faa-c73a52897d7a")
+		(property "Reference" "R35"
+			(at 179.07 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4K7"
+			(at 179.07 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 174.752 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a8d32dc-9d55-43ad-bb05-58c3169dec8c")
+		)
+		(pin "2"
+			(uuid "f87bec60-3412-45b6-8847-8931a1cd7e19")
+		)
+		(instances
+			(project "picofusion"
+				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -16709,7 +17159,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 283.21 104.1399 90)
 			(hide yes)
 			(show_name no)
@@ -16771,7 +17221,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 226.06 160.02 270)
+		(at 226.06 172.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16781,7 +17231,7 @@
 		(dnp no)
 		(uuid "dec89782-7c2b-4a08-9776-595a8bfec746")
 		(property "Reference" "TP9"
-			(at 231.14 160.0199 90)
+			(at 231.14 172.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16792,7 +17242,7 @@
 			)
 		)
 		(property "Value" "BOOTSEL"
-			(at 234.95 160.02 90)
+			(at 234.95 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16803,7 +17253,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 226.06 165.1 0)
+			(at 226.06 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16814,7 +17264,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 165.1 0)
+			(at 226.06 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16825,7 +17275,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 226.06 160.02 0)
+			(at 226.06 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16842,6 +17292,98 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
 					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TC2030")
+		(at 222.25 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ebddcb17-463d-4405-b9cf-0aee5047f7b7")
+		(property "Reference" "J5"
+			(at 223.52 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TC2030"
+			(at 223.52 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+			(at 223.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/2019/12/TC2030-IDC-NL-Datasheet-Rev-B.pdf"
+			(at 223.52 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tag-Connect’s 6-pins connector"
+			(at 222.25 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "151ea280-55be-4f17-a5fd-42999a820f78")
+		)
+		(pin "6"
+			(uuid "c927a278-6f6d-47bb-82c5-0e32dce2f75e")
+		)
+		(pin "2"
+			(uuid "2e4b356d-495c-4225-96ff-abec22d5b3dc")
+		)
+		(pin "3"
+			(uuid "59518875-a18c-46f0-9791-3ad47853561c")
+		)
+		(pin "4"
+			(uuid "5b59726e-692e-499b-a155-c97f9e732c7b")
+		)
+		(pin "5"
+			(uuid "804b3c7d-ae8e-4ccc-a4d5-5b451d95e213")
+		)
+		(instances
+			(project "picofusion"
+				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -16920,84 +17462,6 @@
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 226.06 162.56 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f9c7d752-9b53-4df1-9e59-f679d75f3364")
-		(property "Reference" "TP7"
-			(at 231.14 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 234.95 162.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 226.06 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 226.06 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a37d3a2f-d8fa-4e65-8db0-f1013c9a3eae")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0"
-					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -17102,7 +17566,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 279.4 57.1499 90)
 			(hide yes)
 			(show_name no)
@@ -17184,7 +17648,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 349.25 59.6899 90)
 			(hide yes)
 			(show_name no)
