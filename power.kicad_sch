@@ -5073,7 +5073,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 35.56 38.862 90)
 			(hide yes)
 			(show_name no)

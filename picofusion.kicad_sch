@@ -5490,16 +5490,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 27.94) (xy 60.96 27.94)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "178201a6-4959-4e1b-8d77-0af0c631a25a")
-	)
-	(wire
-		(pts
 			(xy 88.9 250.19) (xy 86.36 250.19)
 		)
 		(stroke
@@ -7037,6 +7027,16 @@
 			(type default)
 		)
 		(uuid "90c159d4-ed2c-4708-8f1c-dfce927b7629")
+	)
+	(wire
+		(pts
+			(xy 39.37 27.94) (xy 60.96 27.94)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "91d266f0-9ac0-4f52-a153-42309ffd45ff")
 	)
 	(wire
 		(pts
@@ -12045,7 +12045,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 31.75 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -15642,7 +15642,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 21.59 72.39 0)
 			(hide yes)
 			(show_name no)
