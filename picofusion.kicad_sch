@@ -10271,7 +10271,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 95.25 251.968 90)
 			(hide yes)
 			(show_name no)
@@ -10926,7 +10926,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 294.64 57.1499 90)
 			(hide yes)
 			(show_name no)
@@ -14443,7 +14443,7 @@
 				)
 			)
 		)
-		(property "Value" "33"
+		(property "Value" "47"
 			(at 34.29 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14453,7 +14453,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 34.29 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -15002,7 +15002,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PESD3V3V1BCSF"
+		(property "Value" "PESD5V0V1BSF"
 			(at 299.72 57.1499 90)
 			(hide yes)
 			(show_name no)
