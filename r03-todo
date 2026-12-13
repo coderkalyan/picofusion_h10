@@ -1,38 +1,22 @@
-R3 respin handoff (2026-12-12)
+R3 respin handoff (updated 2026-12-13)
 
-State: schematic is R3 (RP2350, ICM-45686, BMM350, ICP20100). picofusion.kicad_pcb
-is still the R2 layout (RP2040) and will be redone from scratch, so DRC/parity is
-not meaningful yet. R2 errata are all closed (r02-errata).
+State: schematic is R3 and reviewed sheet by sheet (sensors, peripherals, power,
+top). MCU is RP2354B (in-package flash; external QSPI flash removed); sensors are
+ICM-45686, BMM350, BMP581. picofusion.kicad_pcb is still the R2 layout (RP2040)
+and will be redone from scratch, so DRC/parity is not meaningful yet.
 Re-run ERC: kicad-cli sch erc --severity-all picofusion.kicad_sch
+Only remaining ERC item is the intentional +3V3/ISENSE- label warning.
+Firmware-facing notes live in integrations.md.
 
-Probable bugs
-* D7 (PESD3V3V1BCSF, 3.3V ESD) sits on USB_VBUS (5V), which also goes straight to
-  RP2350 GPIO4. Diode conducts at normal VBUS. Likely needs a divider + VBUS-rated ESD.
-  Answer the schematic TODO "what is vbus en vs. det?" first.
-* Reset/boot circuit (schematic TODO "possible bug in this circuit, test keyboard
-  before testing manufacturing"). BOOTSEL has two parallel 10K pull-ups (R18, R21);
-  TP3 via 1K (R20), TP9 via 47R (R32). Compare with h20 r01 fix "RST test point is
-  connected to BOOT0".
+Layout notes (not on the schematic)
+* NT1/NT2 net ties: place on R19 pads 1/2 (Kelvin sense for U9).
+* D27 (+5V TVS): at the +5V castellation, before other +5V loads branch off.
+* U8 BMP581: no vias/traces or solder mask under the part; keep the lid vent clear.
+* C12 (BMM350 CRST): directly at the CRST pin.
 
-Missing part data (blocks layout)
-* U9 INA190 value is "~"; pick gain variant.
-
-Resolved part data (standard-libs c0bbd60)
-* U2 now uses stock Package_DFN_QFN:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm_ThermalVias.
-  The cached MCU_RaspberryPi_RP2350 symbol still defaults to the missing
-  RP2350_80QFN_minimal lib; fix the symbol default in standard-libs if re-placing U2.
-* U5 BMM350: BMM350:BGA-9_3x3_1.28x1.28mm.
-* L1: Inductor_SMD_Extra:AOTA-B201610S3R3-101-T; Q1: Package_DFN_QFN_Extra:Nexperia_DFN0606-3.
-* J1-J4: 8 pins per side, PinCastellation_1x08_P2.00mm_Vertical.
-
-Open notes
-* peripherals sheet TODO "identify parts and check resistances": LEDs D4/D6 (blue),
-  D5 (red) with 1K5 R7/R14/R23.
-
-ERC cleanup
-* PWR_FLAG for VREG_AVDD, U3 IN, #PWR03 (power_pin_not_driven errors; wiring looks fine).
-* Update Y1 and U7 from library (lib_symbol_mismatch).
-* Intentional shared nets warn: BOOTSEL/QSPI_nCS, +3V3/ISENSE-. Drop one label each to silence.
+Watch on dev units
+* Blue LEDs D4/D6 at 1K5 may be dim on high-Vf parts; D2 (QBLP595-IG) has no
+  low-current Vf spec. Change resistors only if brightness is a problem.
 
 Candidates carried from h20 r01-errata (open there)
 * safety LED + button, more LEDs, EEPROM, traceability / hardware version marking,

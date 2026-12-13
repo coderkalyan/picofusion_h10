@@ -13,4 +13,5 @@
   (lib (name "BMM350")(type "KiCad")(uri "${KIPRJMOD}/standard-libs/footprint/BMM350.pretty")(options "")(descr ""))
   (lib (name "Inductor_SMD_Extra")(type "KiCad")(uri "${KIPRJMOD}/standard-libs/footprint/Inductor_SMD_Extra.pretty")(options "")(descr ""))
   (lib (name "Package_DFN_QFN_Extra")(type "KiCad")(uri "${KIPRJMOD}/standard-libs/footprint/Package_DFN_QFN_Extra.pretty")(options "")(descr ""))
+  (lib (name "Package_LGA_Extra")(type "KiCad")(uri "${KIPRJMOD}/standard-libs/footprint/Package_LGA_Extra.pretty")(options "")(descr ""))
 )
