@@ -1,0 +1,35 @@
+R3 respin handoff (2026-12-12)
+
+State: schematic is R3 (RP2350, ICM-45686, BMM350, ICP20100). picofusion.kicad_pcb
+is still the R2 layout (RP2040) and will be redone from scratch, so DRC/parity is
+not meaningful yet. R2 errata are all closed (r02-errata).
+Re-run ERC: kicad-cli sch erc --severity-all picofusion.kicad_sch
+
+Probable bugs
+* D7 (PESD3V3V1BCSF, 3.3V ESD) sits on USB_VBUS (5V), which also goes straight to
+  RP2350 GPIO4. Diode conducts at normal VBUS. Likely needs a divider + VBUS-rated ESD.
+  Answer the schematic TODO "what is vbus en vs. det?" first.
+* Reset/boot circuit (schematic TODO "possible bug in this circuit, test keyboard
+  before testing manufacturing"). BOOTSEL has two parallel 10K pull-ups (R18, R21);
+  TP3 via 1K (R20), TP9 via 47R (R32). Compare with h20 r01 fix "RST test point is
+  connected to BOOT0".
+
+Missing part data (blocks layout)
+* Footprint lib RP2350_80QFN_minimal (U2) not in fp-lib-table and not found locally.
+* U5 BMM350 has no footprint (none in standard-libs).
+* U9 INA190 value is "~"; pick gain variant.
+* J1-J4 are Conn_01x08 symbols on PinCastellation_1x10 footprints (R2 used 01x10).
+  Decide 8 vs 10 pins per side.
+
+Open notes
+* peripherals sheet TODO "identify parts and check resistances": LEDs D4/D6 (blue),
+  D5 (red) with 1K5 R7/R14/R23.
+
+ERC cleanup
+* PWR_FLAG for VREG_AVDD, U3 IN, #PWR03 (power_pin_not_driven errors; wiring looks fine).
+* Update Y1 and U7 from library (lib_symbol_mismatch).
+* Intentional shared nets warn: BOOTSEL/QSPI_nCS, +3V3/ISENSE-. Drop one label each to silence.
+
+Candidates carried from h20 r01-errata (open there)
+* safety LED + button, more LEDs, EEPROM, traceability / hardware version marking,
+  test points, KiCad font warning.
