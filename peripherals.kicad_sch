@@ -1705,6 +1705,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 40.64) (xy 248.92 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a17258e-a3ec-4dd8-b94f-4a0bdf1d4f9b")
+	)
+	(wire
+		(pts
 			(xy 92.71 44.45) (xy 92.71 41.91)
 		)
 		(stroke
@@ -2110,6 +2120,17 @@
 		)
 		(uuid "88556f11-2eda-4aef-ad99-92b45de733ba")
 	)
+	(hierarchical_label "ENABLE"
+		(shape input)
+		(at 246.38 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "92acd1ed-70a6-493a-ace6-58b41180c3f1")
+	)
 	(hierarchical_label "CAN_RX"
 		(shape input)
 		(at 138.43 71.12 180)
@@ -2186,84 +2207,6 @@
 			(justify right)
 		)
 		(uuid "fb586de6-5979-41d7-b394-b80f012efdd2")
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 248.92 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0724874e-3c87-4696-9a33-c00296af10b8")
-		(property "Reference" "#PWR059"
-			(at 248.92 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 248.92 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "addcd6f1-9244-4d92-a1f9-c3046e188162")
-		)
-		(instances
-			(project "picofusion"
-				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/e5aa3533-5669-40a0-bf77-551a163f0f44"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2954,7 +2897,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 52.07 38.608 90)
 			(hide yes)
 			(show_name no)
@@ -3788,7 +3731,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 52.07 52.578 90)
 			(hide yes)
 			(show_name no)

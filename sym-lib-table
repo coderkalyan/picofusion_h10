@@ -13,4 +13,5 @@
 	(lib (name "Sensor_Magnetic_Extra") (type "KiCad") (uri "${KIPRJMOD}/standard-libs/symbol/Sensor_Magnetic_Extra.kicad_sym") (options "") (descr ""))
 	(lib (name "Sensor_Pressure_Extra") (type "KiCad") (uri "${KIPRJMOD}/standard-libs/symbol/Sensor_Pressure_Extra.kicad_sym") (options "") (descr ""))
 	(lib (name "Power_Protection_Extra") (type "KiCad") (uri "${KIPRJMOD}/standard-libs/symbol/Power_Protection_Extra.kicad_sym") (options "") (descr ""))
+	(lib (name "Regulator_Linear_Extra") (type "KiCad") (uri "${KIPRJMOD}/standard-libs/symbol/Regulator_Linear_Extra.kicad_sym") (options "") (descr ""))
 )

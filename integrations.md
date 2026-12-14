@@ -23,3 +23,10 @@
 
 - Enable the internal pull-ups on GPIO1 (UART0 RX, GNSS) and GPIO5 (UART1 RX,
   telemetry); they float if the carrier leaves those castellations unconnected.
+
+## U1 RP2354A: on-chip core regulator
+
+- DVDD comes from U8 (TLV75511, 1.1 V); the on-chip regulator is unused (VREG_FB
+  to GND, no inductor). It still powers up and draws about 400 µA until disabled:
+  write 1 to the VREG register's `HIZ` field early in boot (RP2350 datasheet,
+  section 6.3). Never put it in low-power mode.
