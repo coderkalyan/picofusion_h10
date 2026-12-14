@@ -2171,7 +2171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "004c481e-af69-4b39-b35d-a9942872116f")
-		(property "Reference" "R8"
+		(property "Reference" "R15"
 			(at 241.3 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2246,7 +2246,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "R8")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -2264,7 +2264,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08df53ff-5b75-4efa-9072-33e686154e50")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR044"
 			(at 208.28 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2324,7 +2324,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR039")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -2342,7 +2342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d020dc0-dab1-4042-a41e-c53bbd6e9a10")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR045"
 			(at 231.14 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -2403,7 +2403,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR040")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -2421,7 +2421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e0d900b-ac4c-44a3-bf66-eade4a1c1d9c")
-		(property "Reference" "U8"
+		(property "Reference" "U4"
 			(at 222.25 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2509,7 +2509,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "U8")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -2527,7 +2527,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c51b282-6167-4a24-9f1a-6a939b95a2a8")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR039"
 			(at 153.67 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -2588,7 +2588,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR070")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -2606,7 +2606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2baf25c5-ab7a-4d67-93f4-8d4152dd63f3")
-		(property "Reference" "U5"
+		(property "Reference" "U3"
 			(at 132.9533 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2691,7 +2691,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "U5")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -2709,7 +2709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fbfabca-ac72-486c-8d33-76536d7377b3")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR033"
 			(at 60.96 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2769,7 +2769,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR0104")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -2787,7 +2787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3178358f-116a-49ae-b910-42ef3ed889b5")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR043"
 			(at 185.42 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -2848,7 +2848,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR037")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -2866,7 +2866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3195f5f2-ef0e-44bb-a62c-0f38b587f67c")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR032"
 			(at 38.1 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2927,7 +2927,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR028")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -2944,7 +2944,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "37e6b538-3654-4bf2-a49c-9e337c8303fc")
-		(property "Reference" "C23"
+		(property "Reference" "C25"
 			(at 218.44 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,7 +3028,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "C23")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -3045,7 +3045,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "40cccb72-b4b5-4494-9e91-1712d2b5a5d9")
-		(property "Reference" "U4"
+		(property "Reference" "U2"
 			(at 81.28 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3128,7 +3128,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "U4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -3145,7 +3145,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46286a8e-b142-4eef-b772-6ebb50802d27")
-		(property "Reference" "C18"
+		(property "Reference" "C19"
 			(at 50.8 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3229,7 +3229,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "C18")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -3246,7 +3246,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a19d2f6-92a3-4553-9a82-d19cf7a084d9")
-		(property "Reference" "C19"
+		(property "Reference" "C20"
 			(at 71.12 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3330,7 +3330,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "C19")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -3348,7 +3348,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56a42e98-b127-418b-8c2b-51be66110e2d")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR037"
 			(at 130.81 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3408,7 +3408,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR069")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -3426,7 +3426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63bff070-5ff4-4349-8c5a-0e9e89caba54")
-		(property "Reference" "C32"
+		(property "Reference" "C21"
 			(at 120.65 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3499,7 +3499,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "C32")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -3517,7 +3517,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64589da6-02cf-4acd-8ea6-9e7e8795f1aa")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR038"
 			(at 146.05 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3577,7 +3577,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR071")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -3595,7 +3595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65bade9b-bbb9-4ba3-89fe-04b8224c4062")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR036"
 			(at 107.95 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3656,7 +3656,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR021")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -3674,7 +3674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "778bd863-ba55-4ebd-8e98-3e8cd6b1235a")
-		(property "Reference" "R9"
+		(property "Reference" "R16"
 			(at 250.19 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3749,7 +3749,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "R9")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -3767,7 +3767,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d2b84d8-fe26-47ae-a334-4a298a53d9de")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR035"
 			(at 77.47 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3827,7 +3827,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR022")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -3845,7 +3845,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bae085f7-9f75-49bc-9b9f-a9e6c529d053")
-		(property "Reference" "C33"
+		(property "Reference" "C22"
 			(at 140.97 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3929,7 +3929,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "C33")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -3947,7 +3947,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1b0ee0c-2ccc-49f5-af58-41f57aee51c8")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR041"
 			(at 161.29 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4007,7 +4007,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR014")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -4025,7 +4025,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1ba7171-42b9-48bb-91ff-ceb1ef8f8f8e")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR042"
 			(at 190.5 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4085,7 +4085,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR041")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -4102,7 +4102,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e34c1ba9-8908-4882-8a85-41691cdd4adc")
-		(property "Reference" "C22"
+		(property "Reference" "C24"
 			(at 198.12 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4186,7 +4186,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "C22")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -4204,7 +4204,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efa8cb7c-0a07-4eee-927a-2a86ab257065")
-		(property "Reference" "C12"
+		(property "Reference" "C23"
 			(at 154.94 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4268,7 +4268,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "C12")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -4286,7 +4286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4d12da7-fe30-4907-a79d-3b873a478eb9")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR034"
 			(at 83.82 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4347,7 +4347,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR031")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -4364,7 +4364,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "f9e09f23-d859-400e-9c83-7339e91e0763")
-		(property "Reference" "R24"
+		(property "Reference" "R14"
 			(at 80.01 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4450,7 +4450,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "R24")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -4468,7 +4468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd7ca7c0-dfb2-4088-a078-53734e6f0872")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR040"
 			(at 151.13 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4528,7 +4528,7 @@
 		(instances
 			(project "picofusion"
 				(path "/1eae0866-fb43-460e-ba70-4206816f3ae0/1053d281-834b-4710-be99-168959d6bce0"
-					(reference "#PWR072")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
