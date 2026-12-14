@@ -5440,7 +5440,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 102.362 48.26 90)
 			(hide yes)
 			(show_name no)
