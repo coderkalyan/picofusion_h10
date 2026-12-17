@@ -1534,6 +1534,17 @@
 		)
 		(uuid "9b446e17-18b2-445e-8b26-024a1b34423e")
 	)
+	(text "CAN_TERM = 0 & ENABLE = 0 -> Q1 = LINEAR, Q2 = OFF\nCAN_TERM = 0 & ENABLE = 1 -> Q1 = ON Q2 = OFF\nCAN_TERM = 1 & ENABLE = 0 -> Q1 = OFF Q2 = OFF\nCAN_TERM = 1 & ENABLE = 1 -> Q1 = OFF Q2 = ON\n\nassume CANH/CANL sits at 2.0-2.3 VDC recesive, CANL 1V and CANH 3.3V at dominant"
+		(exclude_from_sim no)
+		(at 280.416 79.248 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right top)
+		)
+		(uuid "c64eff3b-b523-4b27-b803-e7853449b4c3")
+	)
 	(text "CAN Transceiver"
 		(exclude_from_sim no)
 		(at 71.12 24.13 0)
